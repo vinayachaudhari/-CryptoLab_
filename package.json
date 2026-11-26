@@ -1,0 +1,12 @@
+{
+  "name": "cryptolab",
+  "version": "1.0.0",
+  "description": "Diffie-Hellman + AES simulator (C++ crypto core, Node gateway, MongoDB Atlas)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "mongodb": "^6.10.0" }
+}
