@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CryptoLab: Diffie-Hellman, AES and DES</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hud">
+  <button class="brand" id="brand" aria-label="Back to start"><span class="brand-mark">C</span><span>CryptoLab</span></button>
+  <nav id="levels" aria-label="Levels"></nav>
+  <div class="stars" aria-live="polite"><span class="star">&#9733;</span><b id="star-count">0</b><span class="of">/ <span id="star-total">0</span></span></div>
+</header>
+<main id="stage" tabindex="-1"></main>
+<footer class="foot">
+  <button class="btn ghost" id="prev">Back</button>
+  <span id="foot-hint" class="foot-hint">Tip: use the arrow keys to move between levels</span>
+  <button class="btn primary" id="next">Next</button>
+</footer>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
